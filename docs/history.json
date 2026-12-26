@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-20 08:59",
-    "holds": "钢铁ETF(44.3) | 通信ETF(41.4)",
-    "total": 48,
-    "pass": 28,
-    "market": "中性",
-    "weight": 50
-  },
-  {
     "time": "2026-12-20 09:44",
     "holds": "钢铁ETF(44.3) | 通信ETF(41.4)",
     "total": 48,
@@ -236,6 +228,14 @@
     "holds": "日经ETF(38.5)",
     "total": 47,
     "pass": 18,
+    "market": "弱势",
+    "weight": 20
+  },
+  {
+    "time": "2026-12-26 10:21",
+    "holds": "日经ETF(38.5)",
+    "total": 46,
+    "pass": 16,
     "market": "弱势",
     "weight": 20
   }
